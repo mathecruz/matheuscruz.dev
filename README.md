@@ -1,52 +1,19 @@
-# Blog
+# matheuscruz.dev
 
-Personal blog built with MkDocs Material.
+Portfolio and resume of Matheus Cruz, in English and Portuguese.
 
-## Setup
+Plain HTML, CSS, and JavaScript in `public/`, no build step. Pushing to `main` syncs `public/` to the S3 bucket behind CloudFront, deleting files that are no longer in `public/`. The site is served only at matheuscruz.dev.
 
-This project uses a local Python virtual environment to keep all dependencies isolated to this folder.
+## Run locally
 
-### Prerequisites
-
-- Python 3.8 or higher
-
-### Installation
-
-1. **Activate the virtual environment:**
-
-   ```bash
-   # On macOS/Linux
-   source .venv/bin/activate
-   
-   # On Windows
-   .venv\Scripts\activate
-   ```
-
-2. **Install dependencies:**
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-### Usage
-
-**Serve locally (with hot reload):**
 ```bash
-mkdocs serve
+python3 -m http.server 7777 -d public
 ```
 
-**Build the site:**
+## Resume PDFs
+
+The resume text lives in `cv/resume-en.md` and `cv/resume-pt.md`. After editing them, rebuild the PDFs in `public/assets/` with Google Chrome installed:
+
 ```bash
-mkdocs build
+python3 cv/build.py
 ```
-
-**Deactivate virtual environment when done:**
-```bash
-deactivate
-```
-
-## Notes
-
-- The `.venv` directory contains all Python dependencies and is already in `.gitignore`
-- All dependencies are installed locally in this folder, not system-wide
-- Always activate the virtual environment before running MkDocs commands

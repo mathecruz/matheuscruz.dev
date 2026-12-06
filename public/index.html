@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matheus Cruz · Sr. Software Engineer</title>
+<meta name="description" content="Matheus Cruz, Sr. Software Engineer at IBM. Open source contributor to Quarkus, Quarkus Flow, Quarkus OpenAPI Generator, Quarkus Dapr, and the Serverless Workflow Java SDK.">
+<link rel="canonical" href="https://matheuscruz.dev/">
+<meta property="og:title" content="Matheus Cruz · Sr. Software Engineer">
+<meta property="og:description" content="Open source Java: Quarkus, Quarkus Flow, and the Serverless Workflow Java SDK.">
+<meta property="og:url" content="https://matheuscruz.dev/">
+<meta property="og:image" content="https://matheuscruz.dev/assets/matheus.jpg">
+<link rel="icon" href="assets/matheus.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="pt">Pular para o conteúdo</span></a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#main">Matheus Cruz</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#open-source">Open source</a>
+      <a href="#experience"><span lang="en">Experience</span><span lang="pt">Experiência</span></a>
+      <a href="#talks"><span lang="en">Talks</span><span lang="pt">Palestras</span></a>
+      <a href="#writing"><span lang="en">Writing</span><span lang="pt">Escrita</span></a>
+      <a href="#contact"><span lang="en">Contact</span><span lang="pt">Contato</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="pt" aria-pressed="false">PT</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="who">
+        <img src="assets/matheus.jpg" alt="Matheus Cruz" width="52" height="52">
+        <div>
+          <strong>Matheus Cruz</strong>
+          <span>Sr. Software Engineer, IBM · Remote</span>
+        </div>
+      </div>
+      <h1>
+        <span lang="en">I build open source tools for orchestrating AI agents in Java.</span>
+        <span lang="pt">Construo ferramentas open source para orquestrar agentes de IA em Java.</span>
+      </h1>
+      <p class="lede" lang="en">At IBM, I work on Quarkus Flow, a runtime for agentic workflows based on the CNCF Open Workflow Specification, and contribute to Quarkus. Before IBM, I built internal developer platforms at Mercado Livre and ran a Kafka platform at Itaú.</p>
+      <p class="lede" lang="pt">Na IBM, trabalho no Quarkus Flow, um runtime de workflows agênticos baseado na Open Workflow Specification da CNCF, e contribuo com o Quarkus. Antes da IBM, construí plataformas internas para desenvolvedores no Mercado Livre e cuidei de uma plataforma de Kafka no Itaú.</p>
+      <div class="actions">
+        <a class="btn primary" href="assets/matheus-cruz-cv-en.pdf" download lang="en">Download CV</a>
+        <a class="btn primary" href="assets/matheus-cruz-cv-pt.pdf" download lang="pt">Baixar currículo</a>
+        <a class="btn" href="#contact"><span lang="en">Get in touch</span><span lang="pt">Fale comigo</span></a>
+        <a class="btn" href="https://github.com/mathecruz">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mcruzdev1">LinkedIn</a>
+      </div>
+    </div>
+
+    <figure class="flowfile" aria-label="A workflow definition describing Matheus Cruz's career">
+      <div class="bar"><span>matheus-cruz.yaml</span><span>dsl 1.0.0</span></div>
+<pre><code><span class="line" style="--i:0"><span class="k">document</span>:</span><span class="line" style="--i:1">  <span class="k">dsl</span>: <span class="s">'1.0.0'</span></span><span class="line" style="--i:2">  <span class="k">namespace</span>: <span class="s">dev.mathecruz</span></span><span class="line" style="--i:3">  <span class="k">name</span>: <span class="s">career</span></span><span class="line" style="--i:4"><span class="k">do</span>:</span><span class="line" style="--i:5">  - <span class="k">learn</span>:</span><span class="line" style="--i:6">      <span class="k">call</span>: <span class="s">java</span></span><span class="line" style="--i:7">      <span class="k">with</span>: { <span class="k">topics</span>: <span class="s">[agentic-ai, workflows]</span> }</span><span class="line" style="--i:8">  - <span class="k">buildPlatforms</span>:   <span class="c"># Mercado Livre, iFood, Itaú</span></span><span class="line" style="--i:9">      <span class="k">set</span>:</span><span class="line" style="--i:10">        <span class="k">users</span>: <span class="s">internal developers</span></span><span class="line" style="--i:11">  - <span class="k">openSource</span>:       <span class="c"># IBM, now</span></span><span class="line" style="--i:12">      <span class="k">for</span>:</span><span class="line" style="--i:13">        <span class="k">each</span>: <span class="s">repo</span></span><span class="line" style="--i:14">        <span class="k">in</span>: <span class="s">[quarkus, quarkus-flow, sdk-java]</span></span><span class="line" style="--i:15">      <span class="k">do</span>:</span><span class="line" style="--i:16">        - <span class="k">contribute</span>: { <span class="k">call</span>: <span class="s">github</span> }</span><span class="line" style="--i:17">  - <span class="k">share</span>:</span><span class="line" style="--i:18">      <span class="k">fork</span>:</span><span class="line" style="--i:19">        <span class="k">branches</span>:</span><span class="line" style="--i:20">          - <span class="k">speak</span>: { <span class="k">call</span>: <span class="s">tdc</span> }</span><span class="line" style="--i:21">          - <span class="k">teach</span>: { <span class="k">call</span>: <span class="s">ada-tech</span> }</span><span class="line" style="--i:22">          - <span class="k">community</span>: { <span class="k">call</span>: <span class="s">java-community</span> }</span></code></pre>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="open-source">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="kicker">Open source</span>
+      <div>
+        <h2 lang="en">Projects I contribute to.</h2>
+        <h2 lang="pt">Projetos em que contribuo.</h2>
+        <p lang="en">My role in each project, with merged pull requests counted on GitHub in December 2026.</p>
+        <p lang="pt">Meu papel em cada projeto, com os pull requests merged contados no GitHub em dezembro de 2026.</p>
+      </div>
+    </div>
+
+    <div class="repos">
+      <article class="repo lead">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/quarkiverse/quarkus-flow">Quarkus Flow</a></h3>
+            <p class="tag" lang="en">Maintains core parts</p>
+            <p class="tag" lang="pt">Mantém partes core</p>
+            <p class="what" lang="en">Workflow runtime for agentic workflows, based on the Open Workflow Specification (CNCF).</p>
+            <p class="what" lang="pt">Runtime de workflows agênticos, baseado na Open Workflow Specification (CNCF).</p>
+          </div>
+        </div>
+        <ul lang="en">
+          <li>Dev UI to view workflow definitions as Mermaid diagrams and run workflows</li>
+          <li>Mutiny support in the Flow API</li>
+          <li>Injection of versioned workflows loaded from the YAML DSL</li>
+        </ul>
+        <ul lang="pt">
+          <li>Dev UI para ver definições de workflow como diagramas Mermaid e executar workflows</li>
+          <li>Suporte a Mutiny na Flow API</li>
+          <li>Injeção de workflows versionados carregados da DSL em YAML</li>
+        </ul>
+        <div class="meta"><span>127 ★</span><a href="https://github.com/quarkiverse/quarkus-flow/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">141 PRs merged</a></div>
+      </article>
+
+      <article class="repo">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/quarkiverse/quarkus-openapi-generator">Quarkus OpenAPI Generator</a></h3>
+            <p class="tag">Maintainer · Release manager</p>
+          </div>
+        </div>
+        <p class="what" lang="en">Generates REST clients and servers from OpenAPI specifications.</p>
+        <p class="what" lang="pt">Gera clientes e servidores REST a partir de especificações OpenAPI.</p>
+        <ul lang="en">
+          <li>OpenAPITools generator support in the server extension</li>
+          <li>Bean Validation from apicurio-codegen</li>
+          <li>Snapshot deploys and ecosystem CI against Quarkus LTS</li>
+        </ul>
+        <ul lang="pt">
+          <li>Suporte ao gerador OpenAPITools na extensão de servidor</li>
+          <li>Bean Validation via apicurio-codegen</li>
+          <li>Deploy de snapshots e CI de ecossistema com o Quarkus LTS</li>
+        </ul>
+        <div class="meta"><span>152 ★</span><a href="https://github.com/quarkiverse/quarkus-openapi-generator/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">109 PRs merged</a></div>
+      </article>
+
+      <article class="repo">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/quarkusio/quarkus">Quarkus</a></h3>
+            <p class="tag" lang="en">Contributor</p>
+            <p class="tag" lang="pt">Contribuidor</p>
+          </div>
+        </div>
+        <p class="what" lang="en">Kubernetes-native Java framework.</p>
+        <p class="what" lang="pt">Framework Java nativo para Kubernetes.</p>
+        <ul lang="en">
+          <li>Spring compatibility: <code>@RestQuery</code> maps and named beans</li>
+          <li>Error page improvements and live reload docs</li>
+          <li>Kubernetes <code>envFrom</code> prefixes</li>
+        </ul>
+        <ul lang="pt">
+          <li>Compatibilidade com Spring: mapas em <code>@RestQuery</code> e beans nomeados</li>
+          <li>Melhorias na página de erro e docs de live reload</li>
+          <li>Prefixos em <code>envFrom</code> no Kubernetes</li>
+        </ul>
+        <div class="meta"><span>16k ★</span><a href="https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">74 PRs merged</a></div>
+      </article>
+
+      <article class="repo">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/open-workflow-specification/sdk-java">Serverless Workflow SDK Java</a></h3>
+            <p class="tag" lang="en">Contributor</p>
+            <p class="tag" lang="pt">Contribuidor</p>
+          </div>
+        </div>
+        <p class="what" lang="en">Java SDK for the Open Workflow Specification.</p>
+        <p class="what" lang="pt">SDK Java da Open Workflow Specification.</p>
+        <ul lang="en">
+          <li>Thread-safe workflow execution start</li>
+          <li>OpenAPI server and parameter resolution</li>
+          <li>GraalVM native image configuration</li>
+        </ul>
+        <ul lang="pt">
+          <li>Início de execução de workflow thread-safe</li>
+          <li>Resolução de servidores e parâmetros OpenAPI</li>
+          <li>Configuração para GraalVM native image</li>
+        </ul>
+        <div class="meta"><span>114 ★</span><a href="https://github.com/open-workflow-specification/sdk-java/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">55 PRs merged</a></div>
+      </article>
+
+      <article class="repo">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/quarkiverse/quarkus-dapr">Quarkus Dapr</a></h3>
+            <p class="tag">Maintainer · Release manager</p>
+          </div>
+        </div>
+        <p class="what" lang="en">Dapr integration for Quarkus applications.</p>
+        <p class="what" lang="pt">Integração do Dapr com aplicações Quarkus.</p>
+        <ul lang="en">
+          <li>Dev Services and Testcontainers for Dapr</li>
+          <li>Workflow dashboard in the Dev UI</li>
+          <li>Documentation module</li>
+        </ul>
+        <ul lang="pt">
+          <li>Dev Services e Testcontainers para o Dapr</li>
+          <li>Dashboard de workflows na Dev UI</li>
+          <li>Módulo de documentação</li>
+        </ul>
+        <div class="meta"><span>36 ★</span><a href="https://github.com/quarkiverse/quarkus-dapr/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">41 PRs merged</a></div>
+      </article>
+      <article class="repo">
+        <div class="repo-top">
+          <div>
+            <h3><a href="https://github.com/kubesmarts/logic-apps">Logic Apps</a></h3>
+            <p class="tag">Maintainer · Release manager</p>
+          </div>
+        </div>
+        <p class="what" lang="en">Supporting services for OpenShift Serverless Logic, such as the Data Index for workflow instances.</p>
+        <p class="what" lang="pt">Serviços de apoio do OpenShift Serverless Logic, como o Data Index de instâncias de workflow.</p>
+        <ul lang="en">
+          <li>Support for multiple workflow namespaces in the Data Index</li>
+          <li>Workflow application IDs across Data Index modes</li>
+        </ul>
+        <ul lang="pt">
+          <li>Suporte a múltiplos namespaces de workflow no Data Index</li>
+          <li>IDs de aplicação de workflow em todos os modos do Data Index</li>
+        </ul>
+        <div class="meta"><a href="https://github.com/kubesmarts/logic-apps/pulls?q=is%3Apr+author%3Amathecruz+is%3Amerged">30 PRs merged</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="experience">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="kicker" lang="en">Experience</span>
+      <span class="kicker" lang="pt">Experiência</span>
+      <div>
+        <h2 lang="en">Where I've worked.</h2>
+        <h2 lang="pt">Onde trabalhei.</h2>
+      </div>
+    </div>
+
+    <div class="jobs">
+      <article class="job">
+        <div class="when"><span lang="en">12/2025 – now</span><span lang="pt">12/2025 – atual</span></div>
+        <div>
+          <h3>IBM</h3>
+          <p class="role">Software Engineer · Remote</p>
+          <ul lang="en">
+            <li>Builds open source tools for orchestrating AI agents in Java, mainly Quarkus Flow, a workflow runtime based on the Open Workflow Specification, and contributes to Quarkus.</li>
+            <li>Maintainer and release manager of Logic Apps, Quarkus OpenAPI Generator, and Quarkus Dapr; maintains core parts of Quarkus Flow.</li>
+            <li>Contributes to the Kubernetes operator for Quarkus Flow, built with Kubebuilder, and works in Go on the Serverless Workflow Go SDK.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Desenvolve ferramentas open source para orquestração de agentes de IA em Java, principalmente o Quarkus Flow, runtime de workflows baseado na Open Workflow Specification, e contribui com o Quarkus.</li>
+            <li>Maintainer e release manager do Logic Apps, do Quarkus OpenAPI Generator e do Quarkus Dapr; mantém partes core do Quarkus Flow.</li>
+            <li>Contribui com o operator Kubernetes do Quarkus Flow, construído com Kubebuilder, e trabalha em Go no SDK Go do Serverless Workflow.</li>
+          </ul>
+          <p class="stack" lang="en">Java, Go, Quarkus, Maven, Gizmo, Jandex, Kubernetes, Kubebuilder · AI-assisted development with Claude and IBM Bob</p>
+          <p class="stack" lang="pt">Java, Go, Quarkus, Maven, Gizmo, Jandex, Kubernetes, Kubebuilder · desenvolvimento assistido por IA com Claude e IBM Bob</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when"><span lang="en">01/2026 – now</span><span lang="pt">01/2026 – atual</span></div>
+        <div>
+          <h3>Open Workflow Specification (CNCF)</h3>
+          <p class="role" lang="en">Contributor</p>
+          <p class="role" lang="pt">Contribuidor</p>
+          <ul lang="en">
+            <li>Develops features and fixes in the Serverless Workflow Java SDK and takes part in API design discussions for workflow orchestration.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Desenvolve funcionalidades e correções no SDK Java do Serverless Workflow e participa das discussões de design de API para orquestração de workflows.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when"><span lang="en">03/2023 – now</span><span lang="pt">03/2023 – atual</span></div>
+        <div>
+          <h3>Ada Tech</h3>
+          <p class="role" lang="en">Teacher (part-time)</p>
+          <p class="role" lang="pt">Professor (meio período)</p>
+          <ul lang="en">
+            <li>Teaches Quarkus, Java, OOP, Selenium WebDriver, TypeScript, Angular, and programming fundamentals, with an emphasis on practical work.</li>
+            <li>Has taught dozens of classes and hundreds of students, using interactive materials and real-world projects for each topic.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Ensina Quarkus, Java, POO, Selenium WebDriver, TypeScript, Angular e fundamentos de programação, com foco na prática.</li>
+            <li>Já deu aula para dezenas de turmas e centenas de alunos, com materiais interativos e projetos reais para cada tema.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">12/2024 – 12/2025</div>
+        <div>
+          <h3>Itaú Unibanco</h3>
+          <p class="role">Senior Platform Engineer</p>
+          <ul lang="en">
+            <li>Maintained and evolved the control plane of the bank's Kafka as a Service (KaaS) platform: 7+ clusters and 1,000+ topics serving 200+ squads, including critical Pix payment flows.</li>
+            <li>Supported the bank's migration from the mainframe to public cloud through the KaaS platform.</li>
+            <li>Designed and implemented platform solutions to reduce cost and delivery lead time and to improve developer experience and productivity for teams using Kafka.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Manteve e evoluiu o control plane da plataforma Kafka as a Service (KaaS) do banco: 7+ clusters e 1.000+ tópicos, atendendo 200+ squads, incluindo fluxos críticos de pagamento via Pix.</li>
+            <li>Apoiou a migração do mainframe para a nuvem pública por meio da plataforma KaaS.</li>
+            <li>Projetou e implementou soluções de plataforma para reduzir custo e lead time de entrega e melhorar a experiência e a produtividade dos desenvolvedores que usam Kafka.</li>
+          </ul>
+          <p class="stack">Java, Python, Spring Boot, AWS (Lambda, Step Functions, S3, SNS, SQS, EventBridge), Kubernetes, Terraform, Kafka, Kafka Connect</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">08/2024 – 11/2024</div>
+        <div>
+          <h3>iFood</h3>
+          <p class="role">Senior Software Engineer</p>
+          <ul lang="en">
+            <li>Built AI-powered chat solutions supporting delivery drivers across the delivery lifecycle.</li>
+            <li>Migrated tools built by third-party vendors to in-house solutions, giving the team direct control over their development.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Construiu soluções de chat com IA para apoiar entregadores em todo o ciclo da entrega.</li>
+            <li>Migrou ferramentas feitas por fornecedores externos para soluções internas, dando ao time controle direto sobre o desenvolvimento.</li>
+          </ul>
+          <p class="stack">Kotlin, Spring Boot, Python, Rasa, Kafka, Datadog</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <div class="when">08/2021 – 08/2024</div>
+        <div>
+          <h3>Mercado Livre</h3>
+          <p class="role">Software Engineer</p>
+          <ul lang="en">
+            <li>Co-created the Performance Test Platform, which lets all 9,000+ Mercado Livre developers create performance tests for their applications in Fury, the internal developer platform.</li>
+            <li>Designed Mock Server as a Service, which lets developers create mock servers for contract testing from OpenAPI specifications and custom schemas.</li>
+            <li>Owned the Documentation Platform for publishing Swagger, AsyncAPI, and functional documentation, and implemented search across all published docs.</li>
+            <li>Built tooling to improve code quality, developer experience, and productivity for Mercado Livre developers.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Cocriou a Performance Test Platform, que permite aos 9.000+ devs do Mercado Livre criar testes de performance para suas aplicações no Fury, a plataforma interna de desenvolvimento.</li>
+            <li>Projetou o Mock Server as a Service, que permite criar mock servers para testes de contrato a partir de especificações OpenAPI e schemas próprios.</li>
+            <li>Foi responsável pela Documentation Platform, para publicar documentação Swagger, AsyncAPI e funcional, e implementou a busca em toda a documentação publicada.</li>
+            <li>Construiu ferramentas para melhorar a qualidade de código, a experiência e a produtividade dos desenvolvedores do Mercado Livre.</li>
+          </ul>
+          <p class="stack">Java, Kotlin, Go, JavaScript, React, Spring Boot, JUnit, k6, AWS, Jenkins, NGINX, OpenAPI</p>
+        </div>
+      </article>
+
+      <article class="job compact">
+        <div class="when">04/2021 – 06/2021</div>
+        <div>
+          <h3>Qintess</h3>
+          <p class="role">Software Engineer</p>
+          <ul lang="en"><li>Designed and implemented microservices for the subscription management domain of a large information-services company.</li></ul>
+          <ul lang="pt"><li>Projetou e implementou microsserviços para o domínio de gestão de assinaturas de uma grande empresa de serviços de informação.</li></ul>
+          <p class="stack">Java 11, Spring Boot, Go, AWS, DynamoDB, Redis, Testcontainers</p>
+        </div>
+      </article>
+
+      <article class="job compact">
+        <div class="when">09/2019 – 03/2021</div>
+        <div>
+          <h3>Radix Engenharia e Software</h3>
+          <p class="role">Software Engineer (Oil &amp; Gas)</p>
+          <ul lang="en">
+            <li>Developed an application that monitors offshore risers in real time, issues configurable alerts, and lets operators turn on, turn off, and configure offshore devices.</li>
+            <li>Built the document lifecycle module of a web application used on an FPSO platform, and a report generation module for a North American oil and gas company.</li>
+          </ul>
+          <ul lang="pt">
+            <li>Desenvolveu uma aplicação que monitora risers offshore em tempo real, emite alertas configuráveis e permite ligar, desligar e configurar equipamentos offshore.</li>
+            <li>Construiu o módulo de ciclo de vida de documentos de uma aplicação web usada em uma plataforma FPSO e um módulo de relatórios para uma empresa norte-americana de óleo e gás.</li>
+          </ul>
+          <p class="stack">Java, Spring, InfluxDB, Kapacitor, Angular, C#, ASP.NET MVC, SQL Server</p>
+        </div>
+      </article>
+
+      <article class="job compact">
+        <div class="when">11/2018 – 09/2019</div>
+        <div>
+          <h3>Afferolab · Tasken</h3>
+          <p class="role" lang="en">Software Engineer · Intern</p>
+          <p class="role" lang="pt">Software Engineer · Estagiário</p>
+          <ul lang="en"><li>Built corporate education platforms as Java microservices with AngularJS and React Native, and earlier, MEAN stack web apps and IBM Watson chatbots.</li></ul>
+          <ul lang="pt"><li>Construiu plataformas de educação corporativa com microsserviços Java, AngularJS e React Native e, antes disso, aplicações web MEAN e chatbots com IBM Watson.</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="talks">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="kicker" lang="en">Talks</span>
+      <span class="kicker" lang="pt">Palestras</span>
+      <div>
+        <h2 lang="en">Where I've spoken.</h2>
+        <h2 lang="pt">Onde já palestrei.</h2>
+      </div>
+    </div>
+
+    <ul class="talks">
+      <li class="talk">
+        <time datetime="2026-12-05">05/12/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Quarkus Flow: a espinha dorsal para orquestração de agentes modernos</p><p class="where">DevFest SJC 2026, GDG São José dos Campos</p></div>
+        <div class="links"><a href="https://docs.google.com/presentation/d/1AADj6I_86HswzzCejaigUr1Mett0sHwcyMVY4nOQYak/edit?usp=sharing">slides</a><a href="https://github.com/mathecruz/expenses-flow">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-10-06">06/10/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Domine a orquestração de agentes em Java com Quarkus Flow</p><p class="where">JUG Vale, Adyen São José dos Campos</p></div>
+        <div class="links"><a href="https://mathecruz.github.io/talks/slides/domine-a-orquestracao-de-agentes-em-java-com-quarkus-flow.html">slides</a><a href="https://github.com/mathecruz/expenses-flow">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-09-29">29/09/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Agentic Workflows com Quarkus Flow e LangChain4J</p><p class="where">DevConverge LATAM, IBM São Paulo</p></div>
+        <div class="links"><a href="https://mathecruz.github.io/talks/slides/agentic-workflows-com-quarkus-flow-e-langchain4j.html">slides</a><a href="https://github.com/omatheusmesmo/incident-response-sre">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-09-25">25/09/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Painel: Arquitetura Java em Tempos de IA</p><p class="where">TDC São Paulo 2026, Trilha Arquitetura Java</p></div>
+        <div class="links"><a href="https://thedevconf.com/palestrante/matheus-cruz">TDC</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-09-24">24/09/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Workshop Quarkus LangChain4j: integrando aplicações Java com LLMs</p><p class="where"><span lang="en">TDC São Paulo 2026, workshop coordinator</span><span lang="pt">TDC São Paulo 2026, coordenação do workshop</span></p></div>
+        <div class="links"><a href="https://thedevconf.com/palestrante/matheus-cruz">TDC</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-09-05">05/09/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Todo Sistema Tem um Workflow Escondido</p><p class="where">DevConverge LATAM, Nubank São Paulo</p></div>
+        <div class="links"><a href="https://mathecruz.github.io/talks/slides/todo-sistema-tem-um-workflow-escodido.html">slides</a><a href="https://github.com/mathecruz/agentic-ai-durable">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-06-13">13/06/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Quarkus Flow: Orquestrando Complexidade e Agentes de IA</p><p class="where">SouJava RJ, FIAP Rio de Janeiro</p></div>
+        <div class="links"><a href="https://mathecruz.github.io/talks/slides/quarkus-flow-orquestrando-complexidade-e-agentes-de-ia.html">slides</a><a href="https://github.com/mathecruz/agentic-ai-durable">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2026-05-13">13/05/2026</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Quarkus Flow: orquestrando complexidade e IA</p><p class="where">SouJava, Oracle São Paulo</p></div>
+        <div class="links"><a href="https://youtu.be/DbvKb3dE2_E?t=5302">video</a><a href="https://docs.google.com/presentation/d/1MVw1qHz2BaTjZT2U_CRYcb9hGemtQRKgMiGq-v8Rsqg/edit?usp=sharing">slides</a><a href="https://github.com/mathecruz/agentic-ai-durable">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2025-11-12">12/11/2025</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Frictionless Java: Explorando o Quarkus, do Zero ao Deploy</p><p class="where">YouTube</p></div>
+        <div class="links"><a href="https://www.youtube.com/watch?v=oGZuz5vPtww">video</a><a href="https://github.com/mathecruz/frictionless-java-jugbrazil">demo</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2025-09-18">18/09/2025</time>
+        <div><p class="title"><span class="talk-lang">EN</span>Dapr: Solving the challenges of Distributed Systems</p><p class="where">TDC São Paulo 2025, Trilha AI &amp; Emerging Tech</p></div>
+        <div class="links"><a href="https://thedevconf.com/palestrante/matheus-cruz">TDC</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2024-09-20">20/09/2024</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Workshop Quarkus Super-Heroes: from zero to hero!</p><p class="where"><span lang="en">TDC São Paulo 2024, workshop coordinator</span><span lang="pt">TDC São Paulo 2024, coordenação do workshop</span></p></div>
+        <div class="links"><a href="https://thedevconf.com/palestrante/matheus-cruz">TDC</a></div>
+      </li>
+      <li class="talk">
+        <time datetime="2024-06-12">12/06/2024</time>
+        <div><p class="title"><span class="talk-lang">PT</span>Desbravando o Quarkus: Criando extensões para a sua aplicação nativa de nuvem</p><p class="where">TDC Florianópolis 2024, Trilha Arquitetura Java</p></div>
+        <div class="links"><a href="https://thedevconf.com/palestrante/matheus-cruz">TDC</a><a href="https://www.youtube.com/watch?v=AUywWR689Rs">video</a></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="writing">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="kicker" lang="en">Writing</span>
+      <span class="kicker" lang="pt">Escrita</span>
+      <div>
+        <h2 lang="en">Where I write about Quarkus.</h2>
+        <h2 lang="pt">Onde escrevo sobre Quarkus.</h2>
+      </div>
+    </div>
+    <article class="repo lead writing">
+      <div class="writing-head">
+        <img src="assets/arqano.svg" alt="Arqano, the Quarkus Guru mascot" width="56" height="56">
+        <h3><a href="https://quarkus.guru">quarkus.guru</a></h3>
+      </div>
+      <p class="what" lang="en">An independent blog I own and write, with guides on Quarkus in general: Quarkus Flow, durable workflows, transactions, and OAuth2 for workflows. Written in English.</p>
+      <p class="what" lang="pt">Um blog independente do qual sou dono e autor, com guias sobre Quarkus em geral: Quarkus Flow, workflows duráveis, transações e OAuth2 em workflows. Escrito em inglês.</p>
+      <div class="meta"><a href="https://quarkus.guru"><span lang="en">Read the blog</span><span lang="pt">Ler o blog</span></a></div>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="education">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="kicker" lang="en">Education</span>
+      <span class="kicker" lang="pt">Formação</span>
+      <div>
+        <h2 lang="en">What I studied.</h2>
+        <h2 lang="pt">O que estudei.</h2>
+      </div>
+    </div>
+    <ul class="edu">
+      <li><strong lang="en">Postgraduate, Distributed Systems Architecture</strong><strong lang="pt">Pós-graduação, Arquitetura de Sistemas Distribuídos</strong><span>PUC Minas · 2020 – 2021</span></li>
+      <li><strong lang="en">Associate degree, Systems Analysis and Development</strong><strong lang="pt">Tecnólogo, Análise e Desenvolvimento de Sistemas</strong><span>Estácio · 2018 – 2020</span></li>
+      <li><strong lang="en">Spring Cloud and Microservices</strong><strong lang="pt">Spring Cloud e Microsserviços</strong><span>Caelum · 2019</span></li>
+      <li><strong lang="en">Associate degree, Management Processes</strong><strong lang="pt">Tecnólogo, Processos Gerenciais</strong><span>Estácio · 2015 – 2017</span></li>
+    </ul>
+    <h3 class="sub" lang="en">Languages</h3>
+    <h3 class="sub" lang="pt">Idiomas</h3>
+    <ul class="edu">
+      <li><strong lang="en">Portuguese</strong><strong lang="pt">Português</strong><span lang="en">Native</span><span lang="pt">Nativo</span></li>
+      <li><strong lang="en">English</strong><strong lang="pt">Inglês</strong><span lang="en">Professional working proficiency</span><span lang="pt">Proficiência profissional</span></li>
+      <li><strong lang="en">Spanish</strong><strong lang="pt">Espanhol</strong><span lang="en">Professional working proficiency</span><span lang="pt">Proficiência profissional</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block contact" id="contact">
+  <div class="wrap">
+    <h2 lang="en">Want to talk about Java, workflows, or open source?</h2>
+    <h2 lang="pt">Quer conversar sobre Java, workflows ou open source?</h2>
+    <ul>
+      <li><a class="btn primary" href="assets/matheus-cruz-cv-en.pdf" download lang="en">Download CV</a><a class="btn primary" href="assets/matheus-cruz-cv-pt.pdf" download lang="pt">Baixar currículo</a></li>
+      <li><a class="btn" href="https://www.linkedin.com/in/mcruzdev1">LinkedIn</a></li>
+      <li><a class="btn" href="https://github.com/mathecruz">GitHub</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Matheus Cruz</span>
+  </div>
+</footer>
+</body>
+</html>

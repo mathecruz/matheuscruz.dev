@@ -1,10 +1,4 @@
-site
 .cache
-
 .DS_Store
-/blog-env
-
-/.quarkus
-
-
-.venv
+.venv/
+.idea/
