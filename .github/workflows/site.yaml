@@ -12,7 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       # --delete removes files from the bucket that are no longer in public/ (e.g. old blog posts)
-      - run: aws s3 sync public/ "s3://${{ secrets.AWS_BUCKET }}/" --delete
+      # public-read matches the old upload action; the site is served from these objects
+      - run: aws s3 sync public/ "s3://${{ secrets.AWS_BUCKET }}/" --delete --acl public-read
         env:
           AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY }}
           AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_KEY }}
